@@ -1,0 +1,8 @@
+/.vscode
+/.cache
+obj/*
+app
+imgui.ini
+compile_commands.json
+*.node
+*.face
